@@ -8,15 +8,19 @@ The core rule of time handling is: store and compute in UTC, and convert to loca
 
 ## What is inside
 
-- `01-utc-and-offsets.md` the global reference clock and what an offset is.
-- `02-timezones-vs-offsets.md` why a zone is not the same as a fixed offset.
-- `03-dst-pitfalls.md` the concrete ways daylight saving breaks naive code.
-- `04-iso8601-and-unix-time.md` two unambiguous ways to write a timestamp.
-- `05-practical-rules.md` store UTC, convert at display, and the surrounding habits.
+- [01-utc-and-offsets.md](01-utc-and-offsets.md) the global reference clock and what an offset is.
+- [02-timezones-vs-offsets.md](02-timezones-vs-offsets.md) why a zone is not the same as a fixed offset.
+- [03-dst-pitfalls.md](03-dst-pitfalls.md) the concrete ways daylight saving breaks naive code.
+- [04-iso8601-and-unix-time.md](04-iso8601-and-unix-time.md) two unambiguous ways to write a timestamp.
+- [05-practical-rules.md](05-practical-rules.md) store UTC, convert at display, and the surrounding habits.
 
 ## The stance
 
 This reference treats time as a solved problem with a clear default: UTC everywhere internally, an explicit offset or zone whenever a timestamp is written down, and conversion to local time only at the moment of display. Most time bugs come from storing local time, assuming an offset is a zone, or forgetting daylight saving exists. The rule below removes that whole category.
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
 
 ## License
 
